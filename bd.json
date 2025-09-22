@@ -1,0 +1,17 @@
+[
+   {
+      "idProducto": 1,
+      "description": "zanahoria",
+      "precio": 1500
+   },
+   {
+      "idProducto": 2,
+      "description": "papa",
+      "precio": 2000
+   },
+   {
+      "idProducto": 3,
+      "description": "platano",
+      "precio": 1000
+   }
+]
